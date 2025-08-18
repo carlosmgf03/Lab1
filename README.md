@@ -1,6 +1,6 @@
 # Lab1
 # 🖥️ Laboratorio 2 – Memorias Booteables con Rufus y Ventoy  
-## 🔹 Primer Punto  
+##  Primer Punto  
 
 ### 1.1 Proceso de Booteo en Rufus  
 - **Definición**: El booteo consiste en iniciar un sistema operativo desde un dispositivo externo (USB/CD).  
@@ -47,7 +47,7 @@
 
 ---
 
-## 🔹 Segundo Punto  
+## Segundo Punto  
 
 ### 2.1 Descargar imágenes ISO  
 - **Ubuntu**: desde [ubuntu.com](https://ubuntu.com/download).  
@@ -66,7 +66,7 @@
 
 ---
 
-## 🔹 Tercer Punto  
+##Tercer Punto  
 
 ### 3.1 Preparar partición para Ubuntu  
 - Iniciar el PC desde la memoria booteable (Rufus o Ventoy).  
@@ -77,15 +77,9 @@
   3. Crear partición **ext4** para Ubuntu y una partición de **swap**.  
   4. Continuar con instalación.  
 
-### 3.2 Evidencias  
-📸 Agregar pantallazos:  
-- Menú de instalación.  
-- Proceso de creación de partición.  
-- Instalación finalizada.  
-
 ---
 
-## ✅ Conclusiones  
+## Conclusiones  
 - Rufus es ideal para una ISO específica, rápido y sencillo.  
 - Ventoy es versátil para múltiples ISOs en la misma memoria.  
 - El conocimiento sobre particiones y sistemas de archivos es esencial para administrar instalaciones de SO.  
