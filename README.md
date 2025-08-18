@@ -1,15 +1,5 @@
 # Lab1
 # 🖥️ Laboratorio 2 – Memorias Booteables con Rufus y Ventoy  
-
-## 👥 Integrantes del equipo  
-- Nombre 1  
-- Nombre 2  
-- Nombre 3  
-
-*(Los aportes de cada integrante quedarán reflejados en los insights de GitHub)*  
-
----
-
 ## 🔹 Primer Punto  
 
 ### 1.1 Proceso de Booteo en Rufus  
